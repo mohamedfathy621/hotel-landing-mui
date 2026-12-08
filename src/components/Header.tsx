@@ -35,7 +35,7 @@ export default function Header() {
       <Container maxWidth="lg">
         <Toolbar disableGutters sx={{ minHeight: { xs: 64, md: 76 }, gap: 2 }}>
           <Box component="a" href="#top" sx={{ display: "flex", alignItems: "center" }}>
-            <Box component="img" src="/horizontalWhite.png" alt="MF Hotels" sx={{ height: { xs: 34, md: 40 } }} />
+            <Box component="img" src={`${import.meta.env.BASE_URL}horizontalWhite.png`} alt="MF Hotels" sx={{ height: { xs: 34, md: 40 } }} />
           </Box>
           <Box sx={{ flex: 1 }} />
           <Box component="nav" sx={{ display: { xs: "none", md: "flex" }, gap: 0.5 }}>

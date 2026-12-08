@@ -16,7 +16,7 @@ export default function Footer() {
       <Container maxWidth="lg">
         <Stack direction={{ xs: "column", md: "row" }} spacing={4} sx={{ justifyContent: "space-between", alignItems: { md: "center" } }}>
           <Stack spacing={1.5} sx={{ maxWidth: 360 }}>
-            <Box component="img" src="/horizontalWhite.png" alt="MF Hotels" sx={{ height: 44, width: "fit-content" }} />
+            <Box component="img" src={`${import.meta.env.BASE_URL}horizontalWhite.png`} alt="MF Hotels" sx={{ height: 44, width: "fit-content" }} />
             <Typography sx={{ fontSize: 14 }}>
               The hotel management system for staff and guests: one portal, every branch.
             </Typography>
