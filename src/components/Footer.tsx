@@ -5,7 +5,7 @@ import Typography from "@mui/material/Typography";
 import Link from "@mui/material/Link";
 import Divider from "@mui/material/Divider";
 import { alpha } from "@mui/material/styles";
-import { APP_URL, navLinks } from "../content";
+import { LINKEDIN_URL, navLinks } from "../content";
 import { palette } from "../theme";
 
 const YEAR = new Date().getFullYear();
@@ -27,8 +27,8 @@ export default function Footer() {
                 {link.label}
               </Link>
             ))}
-            <Link href={APP_URL} underline="hover" sx={{ color: palette.gold, fontWeight: 600 }}>
-              Open the portal
+            <Link href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" underline="hover" sx={{ color: palette.gold, fontWeight: 600 }}>
+              View LinkedIn
             </Link>
           </Stack>
         </Stack>

@@ -13,7 +13,7 @@ npm run preview    # serve the build
 npm run lint       # oxlint
 ```
 
-Set `VITE_APP_URL` (see `.env.example`) to point the "Open the portal" buttons at the hotel front end.
+The "View LinkedIn" buttons link to the URL in `LINKEDIN_URL` (`src/content.ts`).
 
 ## Sections
 

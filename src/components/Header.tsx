@@ -13,7 +13,7 @@ import useScrollTrigger from "@mui/material/useScrollTrigger";
 import { alpha } from "@mui/material/styles";
 import MenuIcon from "@mui/icons-material/Menu";
 import CloseIcon from "@mui/icons-material/Close";
-import { APP_URL, navLinks } from "../content";
+import { LINKEDIN_URL, navLinks } from "../content";
 import { palette } from "../theme";
 
 /** Transparent over the hero, solid indigo once the page scrolls. Drawer on small screens. */
@@ -45,8 +45,8 @@ export default function Header() {
               </Button>
             ))}
           </Box>
-          <Button variant="contained" color="secondary" href={APP_URL} sx={{ display: { xs: "none", sm: "inline-flex" } }}>
-            Open the portal
+          <Button variant="contained" color="secondary" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" sx={{ display: { xs: "none", sm: "inline-flex" } }}>
+            View LinkedIn
           </Button>
           <IconButton onClick={() => setOpen(true)} sx={{ display: { md: "none" }, color: "#fff" }} aria-label="Open menu">
             <MenuIcon />
@@ -68,8 +68,8 @@ export default function Header() {
           ))}
         </List>
         <Box sx={{ p: 2 }}>
-          <Button fullWidth variant="contained" color="secondary" href={APP_URL}>
-            Open the portal
+          <Button fullWidth variant="contained" color="secondary" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+            View LinkedIn
           </Button>
         </Box>
       </Drawer>

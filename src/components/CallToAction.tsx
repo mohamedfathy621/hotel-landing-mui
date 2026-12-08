@@ -5,7 +5,7 @@ import Typography from "@mui/material/Typography";
 import Button from "@mui/material/Button";
 import { alpha } from "@mui/material/styles";
 import ArrowForward from "@mui/icons-material/ArrowForward";
-import { APP_URL } from "../content";
+import { LINKEDIN_URL } from "../content";
 import { palette } from "../theme";
 
 export default function CallToAction() {
@@ -32,10 +32,10 @@ export default function CallToAction() {
             Welcome your next guest
           </Typography>
           <Typography sx={{ color: alpha("#fff", 0.8), maxWidth: 520 }}>
-            Open the portal to sign in, or run it in demo mode and explore every screen with sample data.
+            Want to hear more about this project or work together? Connect with me on LinkedIn.
           </Typography>
-          <Button size="large" variant="contained" color="secondary" href={APP_URL} endIcon={<ArrowForward />}>
-            Open the portal
+          <Button size="large" variant="contained" color="secondary" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" endIcon={<ArrowForward />}>
+            View LinkedIn
           </Button>
         </Stack>
       </Container>

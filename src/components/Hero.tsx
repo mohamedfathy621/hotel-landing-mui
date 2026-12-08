@@ -7,7 +7,7 @@ import Grid from "@mui/material/Grid";
 import { alpha } from "@mui/material/styles";
 import ArrowForward from "@mui/icons-material/ArrowForward";
 import DashboardPreview from "./DashboardPreview";
-import { APP_URL, highlights } from "../content";
+import { LINKEDIN_URL, highlights } from "../content";
 import { palette } from "../theme";
 
 export default function Hero() {
@@ -50,10 +50,10 @@ export default function Hero() {
                 <Button
                   size="large"
                   variant="outlined"
-                  href={APP_URL}
+                  href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer"
                   sx={{ color: "#fff", borderColor: alpha("#fff", 0.4), "&:hover": { borderColor: palette.gold, color: palette.goldLight } }}
                 >
-                  Open the portal
+                  View LinkedIn
                 </Button>
               </Stack>
             </Stack>

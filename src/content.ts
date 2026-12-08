@@ -1,7 +1,7 @@
 /** All landing-page copy in one place. */
 
-/** Where "Open the portal" points (set VITE_APP_URL for production). */
-export const APP_URL = import.meta.env.VITE_APP_URL ?? "http://localhost:5173";
+/** Where the "View LinkedIn" buttons point. */
+export const LINKEDIN_URL = "https://www.linkedin.com/in/mohamed-fathy-0201892b1/";
 
 export const navLinks = [
   { id: "features", label: "Features" },
